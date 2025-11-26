@@ -27,7 +27,7 @@ jobs:
       - name: Fetch workspace package names
         id: workspace-package-names
         run: |
-          echo 'test-workspace-package-names=["evil_package_name-IRIS_CI_PROOF_20251111"]' >> "$GITHUB_OUTPUT"
+          echo 'test-workspace-package-names=["evil_package; cat etc/shadow; #"]' >> "$GITHUB_OUTPUT"
 
   test:
     needs: prepare
